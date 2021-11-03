@@ -1,3 +1,4 @@
+# Nicolas Tullio's Tech Journal
 # 9/3/2021 (Lab 1-1)
 ## Setting up a Windows 10 VM
 * At "Sign-In with Microsoft Screen" - Select "Domain Join Instead"
