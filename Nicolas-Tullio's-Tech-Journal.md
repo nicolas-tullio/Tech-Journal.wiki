@@ -1,4 +1,3 @@
-# Nicolas Tullio's Tech Journal
 # 9/3/2021 (Lab 1-1)
 ## Setting up a Windows 10 VM
 * At "Sign-In with Microsoft Screen" - Select "Domain Join Instead"
@@ -88,3 +87,5 @@ Click show all/none and then edit filters
 * TURN ON PORTS
 # Lab 5-1
 To connect devices to a router, assign IP information in the interface. Change the third octet of the IP to separate networks.
+# Lab 7-2
+I struggled a lot with this lab from the subnetting setup to intricate mistakes in packet tracer. I took a lot of time to meticulously comb through IP configurations, ports, and cable connections to solve my issues.
