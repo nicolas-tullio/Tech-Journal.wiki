@@ -91,3 +91,5 @@ To connect devices to a router, assign IP information in the interface. Change t
 I struggled a lot with this lab from the subnetting setup to intricate mistakes in packet tracer. I took a lot of time to meticulously comb through IP configurations, ports, and cable connections to solve my issues.
 # Lab 9-1
 The most important takeaway I had from this lab was to triple-check your numbers. There were several instances where I was routing to the wrong place by simply mistyping a single number.
+# Lab 9-2
+After the last lab, I was significantly more comfortable dealing with static routing. I did however have an issue with routing to the same network. Instead of routing to the separate network, I routed to the same .0 network address. I eventually realized my mistake and changed it to the appropriate network.
