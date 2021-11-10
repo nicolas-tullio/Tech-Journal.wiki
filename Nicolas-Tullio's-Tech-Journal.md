@@ -89,3 +89,5 @@ Click show all/none and then edit filters
 To connect devices to a router, assign IP information in the interface. Change the third octet of the IP to separate networks.
 # Lab 7-2
 I struggled a lot with this lab from the subnetting setup to intricate mistakes in packet tracer. I took a lot of time to meticulously comb through IP configurations, ports, and cable connections to solve my issues.
+# Lab 9-1
+The most important takeaway I had from this lab was to triple-check your numbers. There were several instances where I was routing to the wrong place by simply mistyping a single number.
