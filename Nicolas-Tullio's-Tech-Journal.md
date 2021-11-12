@@ -95,3 +95,5 @@ The most important takeaway I had from this lab was to triple-check your numbers
 After the last lab, I was significantly more comfortable dealing with static routing. I did however have an issue with routing to the same network. Instead of routing to the separate network, I routed to the same .0 network address. I eventually realized my mistake and changed it to the appropriate network.
 # Lab 10-1
 Being familiar with RIP from previous labs, the turned out fairly easy. The only thing I would remind myself about is to RIP to the network directly connected to a router.
+# Lab 11-1
+Similar to the last few labs, the most important aspect when it comes to programming VLANs is to be extremely thorough and meticulous. Make sure that all the devices that you are working with are connected to the right port and are assigned to the correct VLAN. When connecting switches, use cross-over cables and the fastest port on the switch. Also remember to make it a trunk port and select all the VLANs you need.
