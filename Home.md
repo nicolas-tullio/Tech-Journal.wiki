@@ -1,1 +1,2 @@
-Welcome to the Tech-Journal wiki!
+* [[NET-150]]
+* [[SYS-255]]
