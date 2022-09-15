@@ -42,3 +42,14 @@
 ### Capturing snmp Packets nmon01 --> web01
 * On web01-nicolas run: sudo tcpdump -i ens192 port 161 -c10 -AAA
 * On nmon01 run: snmpwalk -Os -c SYS265 -v2c web01-nicolas system
+
+## Terms to Know
+### SNMP service
+* Simple Network Management Protocol, an application layer protocol
+* SNMP talks to the network to find out information related to the network activity.
+### TCP Dump
+* A data-network packet analyzer computer program that runs under a command-line interface
+* It allows TCP/IP and other packets to be transmitted or received over a network to which the computer is attached 
+### Remote Event Log Management
+* Installed on systems in which you can then see basic logs from one system to another
+* Creates a centralized location to show logs
