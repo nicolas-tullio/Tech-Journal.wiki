@@ -26,5 +26,5 @@
 ### Playbook installation 
     > ansible-galaxy install user.role -p roles/
 * In roles create a role.yml file
-![](https://imgur.com/a/c9qEhmy)
+![](https://i.imgur.com/LXoFRD9.png)
 * Execute the playbook: ansible-playbook -i inventory.txt roles/role.yml
