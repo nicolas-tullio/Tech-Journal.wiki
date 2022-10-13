@@ -7,6 +7,6 @@
 
 ## Ansible
 * On controller run: > sudo apt install ansible sshpass python3-paramiko
-    > Sudo apt install ansible sshpass python3-paramiko
-    > on each machine create a file in /etc/sudoers.d/sys265
-    > In this file write:
+* On each machine create a file in /etc/sudoers.d/sys265
+* In this file write:
+> deployer     ALL=(ALL)     NOPASSWD: ALL
