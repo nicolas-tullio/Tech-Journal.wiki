@@ -9,4 +9,4 @@
 * On controller run: > sudo apt install ansible sshpass python3-paramiko
 * On each machine create a file in /etc/sudoers.d/sys265
 * In this file write:
-> deployer     ALL=(ALL)     NOPASSWD: ALL
+> deployer[tab]ALL=(ALL)[tab]NOPASSWD: ALL
