@@ -20,3 +20,4 @@
 * Login with the credentials set in docker-compose.yml
 
 ### phpMyAdmin can now be logged into and includes the MySQL database
+* Use 'docker-compose ps' to verify container status
