@@ -1,7 +1,7 @@
 ## Git on docker01-nicolas
-    > sudo apt-get git
-> git clone https://github.com/nicolas-tullio/Tech-Journal
-> Create a directory structure:
+* sudo apt-get git
+* git clone https://github.com/nicolas-tullio/Tech-Journal
+* Create a directory structure:
     > mkdir -p /Tech-Journal/SYS265/docker01
 > Create a readme file and push it to your GitHub page
     > echo "docker01 configuration" >> README.md
