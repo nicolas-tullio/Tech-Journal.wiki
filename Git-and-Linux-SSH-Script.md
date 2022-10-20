@@ -14,27 +14,32 @@
 
 ## Git on mgmt01-nicolas
 Download git & open git bash
-**
+
 
 Change directories to /Desktop
-    > git clone https://github.com/nicolas-tullio/Tech-Journal
-    > mkdir /Desktop/Tech-Journal/SYS265/mgmt01-nicolas
-> Make README.md file with hostname
-    > echo $HOSTNAME >> README.md
-    > git add .
-    > git status
-    > git commit -m "hostname"
-    > git push
-> Git Pull on docker01-nicolas
-    > sudo git pull
+* git clone https://github.com/nicolas-tullio/Tech-Journal
+* mkdir /Desktop/Tech-Journal/SYS265/mgmt01-nicolas
+
+###  Make README.md file with hostname
+* echo $HOSTNAME >> README.md
+* git add .
+* git status
+* git commit -m "hostname"
+* git push
+
+### Git Pull on docker01-nicolas
+* sudo git pull
 
 ## Hardening SSH
-> Repeat "Git on docker01-nicolas" on web01-nicolas
-> git pull on other systems
-> Back on web01 cd into the SYS265 directory then:
-    > mkdir -p linux/{public-keys,centos7}
-> Time to make a script!
-    > cd into centos7 and create script named secure-ssh.sh
+Repeat "Git on docker01-nicolas" on web01-nicolas and _git pull_ on other systems
+
+
+Back on web01 cd into the SYS265 directory then:
+* mkdir -p linux/{public-keys,centos7}
+
+
+Time to make a script!
+* cd into centos7 and create script named secure-ssh.sh
 
 ### RSA Keypair
 > In the public-keys directory on web01:
