@@ -42,11 +42,11 @@ Time to make a script!
 * cd into centos7 and create script named secure-ssh.sh
 
 ### RSA Keypair
-> In the public-keys directory on web01:
-    > ssh-keygen -t rsa -C "sys265"
-    > Add, commit and push to github
+In the public-keys directory on web01:
+* ssh-keygen -t rsa -C "sys265"
+* Add, commit and push to github
 
 ### Hardening Script
-> git pull on docker01-nicolas
-> Create a script that creates a passwordless user such that the user with the associated private key on web01 can login without password
+* git pull on docker01-nicolas
+Create a script that creates a passwordless user such that the user with the associated private key on web01 can login without password
 * See https://github.com/nicolas-tullio/Tech-Journal/blob/main/SYS265/linux/centos7/secure-ssh.sh 
