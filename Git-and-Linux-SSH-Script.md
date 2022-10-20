@@ -1,18 +1,20 @@
 ## Git on docker01-nicolas
-> sudo apt-get git
-> git clone https://github.com/nicolas-tullio/Tech-Journal
-* Create a directory structure:
-    > mkdir -p /Tech-Journal/SYS265/docker01
-> Create a readme file and push it to your GitHub page
-    > echo "docker01 configuration" >> README.md
-        > git add .
-        > sudo git commit -m "added a readme"
-        > git push
-> git checkout . (restores from last push)
+* sudo apt-get git
+* git clone https://github.com/nicolas-tullio/Tech-Journal
+
+### Create a directory structure:
+* mkdir -p /Tech-Journal/SYS265/docker01
+
+### Create a readme file and push it to your GitHub page
+* echo "docker01 configuration" >> README.md
+* git add .
+* sudo git commit -m "added a readme"
+* git push
+* git checkout . (restores from last push)
 
 ## Git on mgmt01-nicolas
-> Download git & open git bash
-> Change directories to /Desktop
+* Download git & open git bash
+* Change directories to /Desktop
     > git clone https://github.com/nicolas-tullio/Tech-Journal
     > mkdir /Desktop/Tech-Journal/SYS265/mgmt01-nicolas
 > Make README.md file with hostname
