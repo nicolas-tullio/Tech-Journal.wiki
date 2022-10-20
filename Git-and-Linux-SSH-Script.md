@@ -48,5 +48,7 @@ In the public-keys directory on web01:
 
 ### Hardening Script
 * git pull on docker01-nicolas
+
+
 Create a script that creates a passwordless user such that the user with the associated private key on web01 can login without password
 * See https://github.com/nicolas-tullio/Tech-Journal/blob/main/SYS265/linux/centos7/secure-ssh.sh 
