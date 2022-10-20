@@ -14,7 +14,7 @@
 
 ## Git on mgmt01-nicolas
 Download git & open git bash
-***
+**
 
 Change directories to /Desktop
     > git clone https://github.com/nicolas-tullio/Tech-Journal
