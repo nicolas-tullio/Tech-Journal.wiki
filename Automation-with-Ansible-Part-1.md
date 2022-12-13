@@ -11,10 +11,10 @@
 * In this file write:
 > deployer[tab]ALL=(ALL)[tab]NOPASSWD: ALL
 * On controller create an RSA keypair with a passphrase:
-    > ssh-keygen -t rsa -C "sys265"
-    > eval $(ssh-agent)
-    > ssh-add -t 14400
-    > ssh-copy-id deployer@ansible1
+> ssh-keygen -t rsa -C "sys265"
+> eval $(ssh-agent)
+> ssh-add -t 14400
+> ssh-copy-id deployer@ansible1
 
 ## Testing ansible
     > mkdir -p /home/deployer/ansible/roles
