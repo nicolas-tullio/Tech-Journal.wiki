@@ -6,8 +6,8 @@
 # Remember: configure, commit, save and exit
 
 ## Hostname
-  > configure
-  > set system host-name fw01-nicolas
-  > commit
-  > save
-  > exit
+    > configure
+    > set system host-name fw01-nicolas
+    > commit
+    > save
+    > exit
