@@ -7,5 +7,5 @@
     > sudo firewall-cmd --list-all
 
 ## /etc/rsyslog.conf
-Uncomment the following lines:
+### Uncomment the following lines:
 ![](https://i.imgur.com/0AMDYmX.png)
