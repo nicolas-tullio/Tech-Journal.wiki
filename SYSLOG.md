@@ -8,4 +8,4 @@
 
 ## /etc/rsyslog.conf
 Uncomment the following lines:
-![](https://imgur.com/0AMDYmX)
+![](https://i.imgur.com/0AMDYmX.png)
