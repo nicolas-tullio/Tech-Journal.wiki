@@ -1,9 +1,7 @@
 # Ubuntu
-In /etc/rsyslog.conf comment out:
+In /etc/rsyslog.conf comment out and then restart the rsyslog service:
 `$ActionFileDefaultTemplate RSYSLOG_TraditionalFileFormat`
-- Then restart the rsyslog service
 
 # Rocky Linux
-In /etc/rsyslog.conf comment out:
+In /etc/rsyslog.conf comment out and then restart the rsyslog service:
 `module(load="built in:omfile"Template="RSYSLOG_TraditionalFileFormat")`
-- Then restart the rsyslog service
