@@ -3,3 +3,5 @@ In /etc/rsyslog.conf comment out:
 `$ActionFileDefaultTemplate RSYSLOG_TraditionalFileFormat`
 
 # Rocky Linux
+In /etc/rsyslog.conf comment out:
+`module(load="built in:omfile" Template="RSYSLOG_TraditionalFileFormat")`
