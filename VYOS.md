@@ -15,6 +15,7 @@
 ## Interfaces
     > configure
     > set interfaces ethernet eth# description SEC350-(WAN, DMZ, LAN)
+    > set interfaces ethernet eth# address IPADDRESS/MASK
     > commit
     > save
     > exit
