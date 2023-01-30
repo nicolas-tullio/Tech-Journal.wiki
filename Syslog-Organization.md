@@ -13,7 +13,7 @@
 2. This can be tested by connecting via ssh and failing a password attempt
 
 ## Drop in Rsyslog config
-* Drop a custom rsyslog config file onto the log machine here: >/etc/rsyslog.d/sec350.conf
+* Drop a custom rsyslog config file onto the log machine here: > /etc/rsyslog.d/sec350.conf
 
 ### Forward logs from VyOS
 In configure mode in VyOS, enter the following:
