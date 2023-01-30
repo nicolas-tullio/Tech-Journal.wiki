@@ -1,5 +1,5 @@
 ## Changing default VyOS password: 
-> set system login user vyos authentication plaintext-password [password]
+    > set system login user vyos authentication plaintext-password [password]
 
 ## Keybased SSH Connections
 1. Install SSH on both devices
