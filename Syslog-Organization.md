@@ -16,7 +16,7 @@
 * Drop a custom rsyslog config file onto the log machine here: 
 > /etc/rsyslog.d/sec350.conf
 
-### Forward logs from VyOS
+## Forward logs from VyOS
 In configure mode in VyOS, enter the following:
->set system syslog host IP_OF_LOG_SYSTEM facility authpriv level info
-Then commit and save the changes.
+> set system syslog host IP_OF_LOG_SYSTEM facility authpriv level info
+* Remember to commit and save
