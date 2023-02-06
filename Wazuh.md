@@ -20,3 +20,4 @@ sudo systemctl daemon-reload
 sudo systemctl enable wazuh-agent
 sudo systemctl start wazuh-agent
 ```
+8. To view in a browser, navigate to the wazuh-nicolas IP
