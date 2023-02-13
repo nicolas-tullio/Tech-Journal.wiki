@@ -45,7 +45,7 @@ Use `tail -f /var/logs/messages` to see logs and troubleshoot from the informati
 1. Generate the text file containing the configuration
 `show configuration commands | grep -v "syslog global|ntp|login|console|config|hw-id|loopback|conntrack" > fw-mgmt-week4.txt`
 2. SCP this file to machine with Git installed
-`scp fw-mgmt-week4.txt joey@172.16.150.10:/home/nicolas`
+`scp fw-mgmt-week4.txt nicolas@172.16.150.10:/home/nicolas`
 3. Move the file into the GitHub repository folder
 `mv fw-mgmt-week4.txt Tech-Journal/SEC-350/fw-mgmt.week4.config.txt`
 4. Git add
