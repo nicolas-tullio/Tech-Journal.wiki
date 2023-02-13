@@ -47,9 +47,9 @@ Use `tail -f /var/logs/messages` to see logs and troubleshoot from the informati
 2. SCP this file to machine with Git installed
 `scp fw-mgmt-week4.txt nicolas@172.16.150.10:/home/nicolas`
 3. Move the file into the GitHub repository folder
-`mv fw-mgmt-week4.txt Tech-Journal/SEC-350/fw-mgmt.week4.config.txt`
+`mv fw-mgmt-week4.txt Tech-Journal/SEC-350/fw-mgmt-week4.txt`
 4. Git add
-`git add fw-mgmt.week4.config.txt`
+`git add fw-mgmt-week4.txt`
 5. Git commit
 `git commit -m Week 4 firewall configs`
 6. Git push
