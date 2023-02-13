@@ -51,6 +51,6 @@ Use `tail -f /var/logs/messages` to see logs and troubleshoot from the informati
 4. Git add
 `git add fw-mgmt.week4.config.txt`
 5. Git commit
-`git commit -m week 4 firewall configs`
+`git commit -m Week 4 firewall configs`
 6. Git push
 `git push`
