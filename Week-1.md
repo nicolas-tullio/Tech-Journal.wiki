@@ -42,6 +42,6 @@ Example:
 ## netcraft
 Online browser-based tool that will find out the technologies and infrastructure used by any site.
 
-Under "What's that site running?" enter the domain name and click the arrow. It will go into background, network, IP delegation, SSL/TLS, Web Trackers, etc. 
+Enter the domain name and click look up. It will go into background, network, IP delegation, SSL/TLS, Web Trackers, etc. 
 
-[https://www.netcraft.com/](https://www.netcraft.com/)
+[https://sitereport.netcraft.com/](https://sitereport.netcraft.com/)
