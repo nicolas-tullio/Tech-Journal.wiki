@@ -7,9 +7,9 @@ A tool for gathering e-mail accounts and subdomain names from public sources.
 Example:
 `theHarvester -d champlain.edu -l 500 -b google`
 
-`-d`: the domain to search or company name (champlain.edu)
+`-d`: the domain to search (champlain.edu)
 
-`-l`: limit the number of results to work with (500)
+`-l`: limit the number of results (500)
 
 `-b`: data source: google, bing, yahoo, twitter, linkedin, etc. 
 
@@ -19,11 +19,11 @@ Allows for extraction of metadata from public documents
 Example:
 `sudo metagoofil -d champlain.edu -t pdf -l 15 -o metagoo_out/`
 
-`-d`: domain to search (champlain.edu)
+`-d`: the domain to search (champlain.edu)
 
 `-t`: filetype to download (pdf, doc, xls, ppt, odp, ods, docx, xlsx, pptx)
 
-`-l`: limit of results to search (15)
+`-l`: limit the number of results (15)
 
 `-o`: working directory (location to save downloaded files)
 
@@ -34,7 +34,7 @@ Example:
 
 `dnsrecon -d champlain.edu -a`
 
-`-d`: domain (champlain.edu)
+`-d`: the domain to search (champlain.edu)
 
 `-a`: zone transfer
 
