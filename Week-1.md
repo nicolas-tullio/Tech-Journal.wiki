@@ -23,7 +23,7 @@ Example:
 
 `-t`: filetype to download (pdf, doc, xls, ppt, odp, ods, docx, xlsx, pptx)
 
-`-l`: limit of results to search (default 200)
+`-l`: limit of results to search (15)
 
 `-o`: working directory (location to save downloaded files)
 
@@ -32,7 +32,7 @@ A tool used to discover and enumerate DNS-related information about a target dom
 
 Example:
 
-`dnsrecon -d chegg.com -a`
+`dnsrecon -d champlain.edu -a`
 
 `-d`: domain (champlain.edu)
 
