@@ -1,4 +1,5 @@
 # Activity 2.1 - Host Discovery
+### Ping sweeper script
 
 ```
 #!/bin/bash
