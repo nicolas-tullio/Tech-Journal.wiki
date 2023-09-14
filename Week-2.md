@@ -1,4 +1,5 @@
 # Activity 2.1 - Host Discovery
+
 ```
 #!/bin/bash
 for i in {2..50}
