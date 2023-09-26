@@ -1,5 +1,3 @@
-# Milestone 1 - ESXi and Basic Networking
-
 ## Setup
 The initial setup for this lab/class required some physical configuration, those steps were as follows:
 * Ensure that the Super Micro server has a uplink connected and plug in the USB containing ESXI 8
