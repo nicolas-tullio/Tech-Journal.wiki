@@ -1,4 +1,6 @@
 # Class Activity 3.1 ‐ DNS Enumeration
+Files from activity: [Link](https://github.com/nicolas-tullio/Tech-Journal/tree/main/SEC-335/Week3)
+
 ## Nmap Target List
 Nmap can be used to generate a list of targets for scanning or further analysis by using the -sL (list targets) flag. This list can then be used for additional enumeration. Additionally, the --dns-servers flag can be used in combination with this to specify a DNS server. In this scenario, Nmap will attempt to perform a reverse lookup of each IP address using the specified DNS server.
 
