@@ -19,5 +19,8 @@ Run the following python commands to connect to and test vCenter:
 
 ### The Deliverable 3 video includes an explanation of the written code as well as a working demo
 
+### Link to code:
+https://github.com/nicolas-tullio/Tech-Journal/blob/main/SYS-350/pyvimomi.py 
+
 # Reflection
 Coding is very much not my strong suit so the most difficult part for me was learning and writing in python. Outside of that, I spent the longest time troubleshooting how to direct the VM search to the right path. Overall I enjoyed the assignment and the relief of functioning code.
