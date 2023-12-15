@@ -20,8 +20,5 @@ Make a Windows Bootable USB with Rufus using the Windows 2019 Server ISO from th
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/3a8ebb38-2b3c-43b3-9035-4d5f4bf49e83)
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/ff284488-773f-44a3-be0d-9e9fb085cc88)
 
-### Repeat these steps for a vSwitch called nat
-![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/fe873815-c064-47ac-a100-268f363dab88)
-
 ### Make the following changes under Server Manager > Local Server
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/1265ce70-c67b-45b3-92e2-60ce892a320f)
