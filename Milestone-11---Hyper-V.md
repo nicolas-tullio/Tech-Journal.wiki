@@ -5,7 +5,7 @@
 ## Deliverable 2.  Provide a screenshot similar to the one below that illustrates that you have installed WAC and the extensions.
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/a4bf6a61-d0ad-4d5a-822a-6d9955f94a52)
 
-##Deliverable 3.  Provide a screenshot similar to the one below that shows connectivity from INTERNAL->WAN->GOOGLE Similar to the one below.
+## Deliverable 3.  Provide a screenshot similar to the one below that shows connectivity from INTERNAL->WAN->GOOGLE Similar to the one below.
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/468e4743-5b55-42b3-b28c-d347b5a45422)
 
 
