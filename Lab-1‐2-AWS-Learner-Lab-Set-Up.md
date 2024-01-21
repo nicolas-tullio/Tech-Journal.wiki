@@ -4,6 +4,10 @@
 
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/7efbf562-32b8-46a9-8205-a02603660ad1)
 
+## Deliverable 2: Screenshot showing security group created
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/24da96f0-a3f2-437e-87b1-9a7ded602d9f)
+
 # Steps
 
 ## Access AWS Learner Lab
