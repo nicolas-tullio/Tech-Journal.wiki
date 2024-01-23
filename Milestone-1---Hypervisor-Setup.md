@@ -19,6 +19,27 @@
 
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/d17eaf16-b5dc-402c-9423-6851229314cc)
 
-* From there I configured my datastores, vSwitches, and corresponding port groups
-* Using the uploaded ISOs I created VMs for a pfSense Firewall VM and a Xubuntu management VM.
+### ISOs
+
+For this step, the provided server was not responding so I uploaded the ISOs manually from the X: drive via ESXI
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/da7b0063-5831-4aaa-a5fc-cf6c82d3f523)
+
+
+## Networking
+
+### vSwitch
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/bddb891a-5960-41b2-b33c-05167f716b3e)
+
+### Port groups
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/692064c1-7639-4a11-97e5-4b31d0a6cf69)
+
+
+## 480-fw
+
+### Create fw VM with the following specs
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/391e32d3-325c-4dc8-b290-194c2f8ae5ed)
 
