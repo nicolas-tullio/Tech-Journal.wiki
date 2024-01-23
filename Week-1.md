@@ -40,8 +40,8 @@ Example:
 
 
 ## netcraft
-Online browser-based tool that will find out the technologies and infrastructure used by any site.
+An online browser-based tool that will find out the technologies and infrastructure used by any site.
 
-Enter the domain name and click look up. It will go into background, network, IP delegation, SSL/TLS, Web Trackers, etc. 
+Enter the domain name and click lookup. It will go into the background, network, IP delegation, SSL/TLS, Web Trackers, etc. 
 
 [https://sitereport.netcraft.com/](https://sitereport.netcraft.com/)
