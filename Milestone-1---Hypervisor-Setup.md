@@ -43,3 +43,57 @@ For this step, the provided server was not responding so I uploaded the ISOs man
 
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/391e32d3-325c-4dc8-b290-194c2f8ae5ed)
 
+### Install pfsense with default settings and assign interfaces
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/c3a4bb85-e0d8-48ec-8427-8af6242bb1c5)
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/d9a4bbcd-379b-40e3-a8d1-1e77f82767e2)
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/ad840e7d-141d-4e47-909e-c42f2d9446b9)
+
+### WAN setup
+* Do not use DHCP to configure WAN
+* Enter your address 10.0.17.x 
+* 24-bit subnet mask
+* For the WAN, the upstream gateway is 192.168.7.250
+* Enter to bypass IPv6 Config
+* Click n when asked about HTTP
+
+### LAN setup
+* Do not use DHCP to configure LAN
+* Enter your address 10.0.17.2
+* 24-bit subnet mask
+* There is no upstream gateway on LAN
+* Enter to bypass IPv6 Config
+* Click n when asked about HTTP
+
+### IP config
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/fa284f66-ed3b-4694-a356-46428a463d49)
+
+### Take a snapshot
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/4e780aba-cfe1-4087-a5e0-909d90a8fe39)
+
+### Adjust fw VM settings 
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/99e861c1-9f69-4a01-a940-555fff12cc0e)
+
+
+## xubuntu-wan
+
+### Create a xubuntu VM with the following specs
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/9df6e8f0-ccad-43b2-b68b-a3682b30e70b)
+
+### Install xubuntu via the uploaded ISO and take a base snapshot
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/834a9fec-f214-4cc1-b5dc-2a9048425990)
+
+### Configure static IP
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/63afee8a-9853-4145-843d-8a85c9dc4337)
+
+### pfSense config via web
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/dd24305a-23ea-4ac1-8982-6fd80efc3434)
+
+## Record proof
