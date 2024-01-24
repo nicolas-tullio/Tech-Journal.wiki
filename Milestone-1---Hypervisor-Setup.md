@@ -51,7 +51,7 @@ For this step, the provided server was not responding so I uploaded the ISOs man
 
 ### WAN setup
 * Do not use DHCP to configure WAN
-* Enter your address 10.0.17.x 
+* Enter your address 192.168.7.205
 * 24-bit subnet mask
 * For the WAN, the upstream gateway is 192.168.7.250
 * Enter to bypass IPv6 Config
