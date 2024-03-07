@@ -38,3 +38,33 @@
 * Select 9: Change timezone to Eastern
 * Select 6: Install updates - ALL
 
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/2d8270f6-d167-4ff1-99ba-092fca0294da)
+
+* Install VMware tools
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/aee8120d-cec5-471a-a8b3-f69894b8af70)
+
+* After you have installed all updates, VMWare tools, and restarted, then pull down the following Sysprep script: https://tinyurl.com/480sysprep 
+
+Edits to script:
+* Comment last 2 lines
+* Uncomment all lines pertaining to creating the deployer user
+
+Run the script and reboot:
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/b4e2e7c4-e464-471b-b10d-03f11851a486)
+
+Finish sysprep:
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/a97338fd-b0fc-4d44-9263-2eb9190fd880)
+
+### Cleanup and snapshot
+
+Shut down and remove the CD/ISO from the VM
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/aab1b834-0925-4033-b073-0578abbb5a6c)
+
+Snapshot the VM as Base
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/4533b4bd-13d8-4323-9806-aaf16411ce84)
+
