@@ -119,7 +119,7 @@ Add-DnsServerResourceRecordPtr -Name "4" -ZoneName "17.0.10.in-addr.arpa" -Allow
 
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/4ce8142a-6689-4449-86a6-e3656632f699)
 
-### Enable remote deaktop
+### Enable remote desktop
 
 ```
 Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name 'fDenyTSConnections' -Value 0
@@ -151,3 +151,14 @@ Restart-Service DHCPServer
 
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/55e690ca-2d57-4ccd-83aa-254a2a4c45a6)
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/dbe2edb1-53e4-4d8d-8873-73f9085e191c)
+
+### Create named domain admin
+
+```
+$pw = Read-Host -Prompt 'Enter Password' -AsSecureString
+New-ADUser -Name nicolas -AccountPassword $pw -PasswordNeverExpires $true -Enabled $True
+Add-ADGroupMember -Identity "Domain Admins" -Members nicolas
+Add-ADGroupMember -Identity "Enterprise Admins" -Members nicolas
+```
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/633249e3-dac8-40e9-92a3-bebd23bc3a2f)
