@@ -1,5 +1,6 @@
 # Deliverables
 
+Video in Canvas
 
 # Steps
 
@@ -68,3 +69,85 @@ Snapshot the VM as Base
 
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/4533b4bd-13d8-4323-9806-aaf16411ce84)
 
+## AD config
+
+
+* Set admin password DONT FORGET IT
+
+* Change the segment to 480-WAN
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/f081a2b6-8bc8-48cf-b62d-a2f3f5162a42)
+
+* Give it an ip of 10.0.17.4/24 and a hostname of dc1
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/b244b395-e983-4a21-8171-6f68b4f3ca68)
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/2609c644-0f06-4f5a-9ba1-5c08a54bc21e)
+
+### Powershell config via xubuntu-wan
+
+* SSH into dc1
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/94044513-230a-4b78-8b62-73b402c85c2a)
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/ec94f5eb-de0a-4140-8faa-70a95a27103b)
+
+### Install ADDS and tools
+
+```
+Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
+```
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/497d2371-919b-4c2f-a6e5-018aa06b1512)
+
+### Create AD forest
+
+```
+Install-ADDSForest -DomainName "nicolas.local"
+```
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/de4ca5b1-216f-43c1-bd33-9d8a0141bc60)
+
+### Install DNS and setup DNS records
+
+```
+Install-WindowsFeature DNS -IncludeManagementTools
+Add-DnsServerPrimaryZone -NetworkId 10.0.17.0/24 -ZoneFile "17.0.10.in-addr.arpa.dns"
+Add-DnsServerResourceRecordA -CreatePtr -Name "vCenter" -ZoneName "nicolas.local" -AllowUpdateAny -IPv4Address "10.0.17.3"
+Add-DnsServerResourceRecordA -CreatePtr -Name "480-fw" -ZoneName "nicolas.local" -AllowUpdateAny -IPv4Address "10.0.17.2"
+Add-DnsServerResourceRecordA -CreatePtr -Name "xubuntu-wan" -ZoneName "nicolas.local" -AllowUpdateAny -IPv4Address "10.0.17.100"
+Add-DnsServerResourceRecordPtr -Name "4" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -AgeRecord -PtrDomainName "dc1.nicolas.local"
+```
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/4ce8142a-6689-4449-86a6-e3656632f699)
+
+### Enable remote deaktop
+
+```
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name 'fDenyTSConnections' -Value 0
+```
+
+### Install and configure DHCP
+
+```
+Install-WindowsFeature DHCP -IncludeManagementTools
+Restart-Service DHCPServer
+Add-DHCPServerv4Scope -Name “Nicolas-Scope” -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active
+Set-DhcpServerv4Scope -ScopeId 10.0.17.0 -Name "Nicolas-Scope" -LeaseDuration 1.00:00:00
+Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain nicolas.local -DnsServer 10.0.17.4 -Router 10.0.17.2
+```
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/85973429-d4aa-4f2e-9f8e-733e83bfb8d9)
+
+Use Administrator for the last few commands:
+
+```
+Add-DhcpServerInDC -DnsName "dc1.nicolas.local" -IPAddress 10.0.17.4
+Restart-Service DHCPServer
+```
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/9eed40a3-933b-4795-91af-37063ab98386)
+
+
+### In xubuntu update the DNS server and search domain
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/55e690ca-2d57-4ccd-83aa-254a2a4c45a6)
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/dbe2edb1-53e4-4d8d-8873-73f9085e191c)
