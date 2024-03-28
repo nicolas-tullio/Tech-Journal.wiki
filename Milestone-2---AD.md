@@ -119,11 +119,14 @@ Add-DnsServerResourceRecordPtr -Name "4" -ZoneName "17.0.10.in-addr.arpa" -Allow
 
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/4ce8142a-6689-4449-86a6-e3656632f699)
 
-### Enable remote desktop
+### Enable remote desktop and allow through Windows FW
 
 ```
 Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name 'fDenyTSConnections' -Value 0
 ```
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/4205cff8-3d62-4d40-8735-6101d7cb7480)
+
 
 ### Install and configure DHCP
 
