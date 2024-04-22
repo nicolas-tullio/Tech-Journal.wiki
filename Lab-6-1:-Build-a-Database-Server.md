@@ -1,5 +1,8 @@
 # Deliverables
 
+## Screenshot of address book with contacts including your name or other identifying info
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/20503f3a-f728-4fc4-a61b-16612b6b5b51)
 
 # Steps
 
