@@ -8,6 +8,10 @@
 
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/a88b67cd-7499-4a4b-9a8d-d3effb480911)
 
+## Screenshot of Alarm with details (click on the alarm link)
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/8fc31724-8fcd-408b-80ca-72e949353c22)
+
 
 # Steps
 
@@ -76,5 +80,52 @@
 
 ### Update the SecurityGroup for your Instance to allow ICMPv4 Inbound from Any
 
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/7c87f7ee-eb4e-4062-a3f0-7c5cd1746faf)
+
+### Set up a continual ping from your workstation to your EC2 instance
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/d7007760-1e5b-4bdf-b7b4-b95ad9fbe8ba)
+
+### Create an alarm using the Amazon EC2 console
+### Select your instance and choose Actions, Monitor and Troubleshoot, Manage CloudWatch alarms
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/dc07d6e3-5874-4130-9dc0-6b275308f3ef)
+
+### For Alarm notification, you can toggle off to configure Amazon Simple Notification Service (Amazon SNS) notifications for now
+
+### For Alarm action, Review the options so you can see what actions could be available - but for this lab we will toggle off.
+
+### For Alarm thresholds, use the `NetworkPacketsIn` metric
+
+* Group Samples by Average
+
+* Criteria is greater than or equal 10 packets (for some reason, in testing it was showing "Bytes" above the packet count filed - but when the alarm was created, it was correct.  It was likely a JavaScript issue
+
+* For Consecutive period, enter 1. For Period, select 5 minutes.
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/260544d5-b245-4998-8ba6-44d1b8c63453)
+
+### Choose Create
+
+### Let your ping run for a few minutes - now check:
+
+* Instance NetworkPacketsIn metric graph in CloudWatch
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/a3af75a2-6ac9-49a2-af99-f77641a09b2c)
+
+* You should see an Alarm show up in CloudWatch
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/8f845c36-6d0c-471b-ac3d-e30e39991668)
+
+* You should also see an Alarm for the instance show up in the EC2 Console 
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/6643ddb6-57b0-43d5-82ef-eba63e3ca208)
 
 
+## Turn off Detailed Monitoring
+
+### Once you have collected all your screenshots - go to EC2 Console - Instances - Select Instance - Actions - Manage and Troubleshoot - Manage Detailed Monitoring - uncheck Enable
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/fbbe7557-3d37-498b-9586-1bdbb5001467)
+
+* That will prevent any CloudWatch Billing.
