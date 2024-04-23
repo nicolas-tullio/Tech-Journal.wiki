@@ -2,7 +2,7 @@
 
 ## Screenshot showing your web browser with you encrypted (https/lock visible) and hostname in address bar
 
-![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/af7f9b3f-4f76-4663-b0cc-75a95c992474)
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/925036a6-5d5b-4f65-ae8d-607c2b19e092)
 
 # Steps
 
