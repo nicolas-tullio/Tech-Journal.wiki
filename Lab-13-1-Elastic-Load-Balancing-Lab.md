@@ -10,6 +10,11 @@
 
 ## AlarmHigh
 
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/659b956c-0b2f-4125-89ea-735daa9d0e71)
+
+## Auto-scaled Instances
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/33723dd2-8c0a-494f-8927-4c364f3426ee)
 
 
 # Steps
@@ -246,13 +251,13 @@ This tells Auto Scaling to maintain an average CPU utilization across all instan
 
 * In the Details pane, copy the DNS name of the load balancer, making sure to omit "(A Record)".
 
-`LabELB-1860656439.us-east-1.elb.amazonaws.com`
+`LabELB-1682420663.us-east-1.elb.amazonaws.com`
 
 ### Open a new web browser tab, paste the DNS Name you just copied, and press Enter.
 
 * The application should appear in your browser. This indicates that the Load Balancer received the request, sent it to one of the EC2 instances, then passed back the result.
 
-![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/14ed1ff6-ff4f-4474-8f63-d715dd8d56c9)
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/7c82851b-de8f-4387-9371-37c5f81413ad)
 
 
 ## Test Auto Scaling
@@ -286,7 +291,13 @@ This will cause the application to generate high loads. The browser page will au
 
 * In less than 5 minutes, the `AlarmLow` alarm should change to OK and the `AlarmHigh` alarm status should change to In alarm.
 
-![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/410bfe3e-9bca-41d7-bc5b-c52d69800a1b)
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/659b956c-0b2f-4125-89ea-735daa9d0e71)
 
+### You can now view the additional instance(s) that were launched
 
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/33723dd2-8c0a-494f-8927-4c364f3426ee)
+
+## Terminate Web Server 1
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/8e79394e-4c24-4506-a234-79ea137b0b61)
 
