@@ -13,31 +13,32 @@
 
 ### Launch an Amazon Linux Instance (T2-micro)
 
-![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/fb007eb5-f624-4b2c-8b82-c4abab42fb12)
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/1f366f07-eeb6-4d36-a62e-ddb45bcb1f69)
 
-![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/6e92fcee-0851-4b49-a9b5-62af16d7cf91)
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/9eedbfcb-1a9a-413c-842a-1b95592eda7f)
 
 ### Connect via SSH
 ### Install httpd
 
-![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/a003dd8b-985a-4b82-8f59-7aeaffd3d722)
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/017eaad5-a0ec-4ece-a96b-bbb5ea70d3a8)
 
 ### Create an index.html file in /var/www/html. (can just be a text file with your name and SYS-360)
 
-![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/76251ba7-e509-4b8b-8fd8-09fefcd7ced8)
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/c1fffc61-36d6-4e99-8b5c-8f135a218ba1)
 
 ### Start httpd and verify you can view page (may need to update Security Group to allow HTTP)
 
-![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/361a682c-d957-48a0-8675-442e70ef5287)
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/33940ce6-f309-4210-9118-67a26b469c6b)
 
 ### Create a Amazon Machine Image from the Instance and call it something you will remember
 
-![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/bd589357-7634-40f0-940e-0ff7c39c1183)
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/42f6a0fa-13af-4dbb-832d-7f344a655c20)
+
+### NOTE MAKE SURE AMI CREATION FINISHES
 
 ### Terminate Instance
 
-![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/3a6c892d-b2f4-40cc-aaa4-3930cdc91638)
-
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/434267c3-5687-4e41-a162-b4b4ad51b4ff)
 
 ## Create Launch Template
 
@@ -97,5 +98,9 @@
 
 ## Testing
 
+### As your systems come up - check the health checks through the Target Groups
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/e366546e-58bd-4553-8a0b-24fccc0acd57)
 
 
+STUCK AT UNHEALTHY
