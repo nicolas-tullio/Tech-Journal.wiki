@@ -38,10 +38,49 @@
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/3b56f41c-a5c4-4475-9310-f17ff3f555ca)
 
 
-## 
+## vCenter config
+
+### Navigate to SSO > Configuration > AD Domain
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/4bd60455-d935-4823-8729-eb44430a08c9)
+
+### Select join AD and enter the domain info
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/9347c230-afc5-4ab4-b755-9521c96686fd)
+
+### Reboot vCenter
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/5005db5b-599c-405b-9f23-0e68026db516)
 
 
+## AD Config
 
+### Create OUs
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/b3f3ea4a-3780-4c4f-8164-57004a102a6c)
+
+### Create `vcenterldap` user
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/34b46876-cab8-4960-bde1-187e1756f999)
+
+### Move named domain admin into Accounts OU
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/96189ec6-cba5-4ebd-ae27-86bd1d7ec378)
+
+### Create vcenter-admin group and add named admin
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/1b8b923e-b539-4ed4-aa3f-b73eddc31670)
+
+
+## Certs
+
+### Use this command to pull the cert we created on dc1
+
+`openssl s_client -connect dc1.nicolas.local:636 -showcerts`
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/382e3432-2602-4666-931d-2a271ab9740e)
+
+### In vcenter navigate to Administration > 
 
 
 
