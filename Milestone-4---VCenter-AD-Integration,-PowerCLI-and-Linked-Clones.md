@@ -1,6 +1,6 @@
-# Deliverables
+# Deliverable
 
-
+### Video in Canvas Studio
 
 # Steps 4.1
 
