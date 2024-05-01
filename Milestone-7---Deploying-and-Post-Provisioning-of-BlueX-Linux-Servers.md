@@ -49,3 +49,13 @@ sudo su
 
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/30c547f3-9f67-4bb3-8d0d-612f248b92f4)
 
+
+## Using your version of 480-utils, create 3 rocky linked clones that land on the BLUE network, picking up a DHCP address.
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/a14158f6-e54f-4cb2-9eb6-127389972b5d)
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/211d2ae4-0de0-4089-88f3-b391ed555f1a)
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/c323aaab-88cf-409c-b68d-0ed2063fff54)
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/68d2d717-3dea-4ff6-baff-63370d8721fc)
