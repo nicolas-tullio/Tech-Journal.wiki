@@ -1,7 +1,8 @@
 # Deliverables
 
+Video in Canvas
 
-# 7.1/7.2 Steps
+# Steps
 
 ## Rocky
 
