@@ -40,9 +40,9 @@ sudo su
 
 ### Create a static route on 480-fw such that 480-WAN traffic destined to the BLUE network IP space (10.0.5.0/24) is routed to the fw-blue1's eth0 interface
 
-![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/1cddac05-26b8-48b5-a8c8-39187c3a21d6)
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/cf414539-b13e-45db-ad75-151a3bbcb898)
 
-![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/5491ec8f-aa24-49c2-b7ef-b2a8497d439c)
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/aa73c448-a6c4-48ce-af5c-c8a98f09c8f1)
 
 
 ## Run ansible playbook for fw-blue1 DHCP config
