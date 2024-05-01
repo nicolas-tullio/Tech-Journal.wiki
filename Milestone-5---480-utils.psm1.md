@@ -1,5 +1,7 @@
 # Deliverables
 
+## Video in Canvas
+### Code: https://github.com/nicolas-tullio/Tech-Journal/tree/main/SYS-480
 
 
 # Steps
