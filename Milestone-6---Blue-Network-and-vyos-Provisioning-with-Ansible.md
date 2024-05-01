@@ -1,5 +1,6 @@
 # Deliverables
 
+Videos in Canvas
 
 # Steps
 
