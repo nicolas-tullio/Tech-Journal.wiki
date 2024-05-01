@@ -45,16 +45,19 @@ https://itacademy.vmware.com/catalog?pagename=Software-Licenses-Repository
 
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/36a392ba-c6a6-4728-9cb6-8b685a42ea9a)
 
-
 ### Update $profile to pull modules
 
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/0ed0f485-97a7-4355-bf46-44a597ba13f4)
 
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/4afa6574-26ba-480c-9eaf-9b08082ce500)
 
-
 ### Import module
 
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/fc87181b-1455-49cc-a515-7c5905155bab)
 
+### Automate with 480driver.ps1
 
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/056989ef-f0d4-4c25-b62c-acd356736769)
+
+### Begin coding in 480-utils.pms1
+* NOTE: Add function call to 480driver.ps1
