@@ -2,7 +2,7 @@
 
 Video in Canvas
 
-# Steps
+# Steps 7.1/7.2
 
 ## Rocky
 
@@ -60,3 +60,44 @@ sudo su
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/c323aaab-88cf-409c-b68d-0ed2063fff54)
 
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/68d2d717-3dea-4ff6-baff-63370d8721fc)
+
+
+# Steps 7.3/7.4
+
+### Run the Rocky playbook 
+
+`ansible-playbook -i inventories/linux.yaml --ask-pass rocky-playbook.yml -K`
+
+### Make sure IP addresses update (may take some time)
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/90f271a8-eaa9-4520-84f2-5f2a75caaa12)
+
+
+## Ubuntu
+
+### Make 2 new Ubuntu clones
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/43b8827f-2818-4ce6-9753-c72be633c14f)
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/317da3d1-af49-4739-b1f3-187c5b096a87)
+
+### Move the VMS to the BLUE1 folder
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/809ea79e-5009-4487-a8aa-474900012e6a)
+
+### Use the Set-Network function to place each new ubuntu vm on the BLUE1-LAN network
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/ea311a94-2a18-4ed2-b141-d2cb8256fd23)
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/feed1759-14a6-4bf4-93ee-fa6bfb15ae6a)
+
+### Create a PreAnsible snapshot on each and power on
+
+### Run playbook
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/2a49066a-6cd4-4e7f-b3f3-864eaf7400a1)
+
+### Check IPs
+
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/54395cf4-7540-4eb5-9879-77fea791e063)
+
