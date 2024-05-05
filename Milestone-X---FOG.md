@@ -118,6 +118,6 @@
 
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/da60dd1c-edb1-447a-b892-2350fa3b8f49)
 
-### Finishedm deployment
+### Finished deployment
 
 ![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/015de194-667e-4ec8-83d9-098aad851d88)
