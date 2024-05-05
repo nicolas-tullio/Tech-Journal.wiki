@@ -110,9 +110,14 @@
 
 ### Create Image
 
+* Boot capture target to iPv4 and perform a quick registration and inventory via FOG
 
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/7df0a11e-0a8e-47dc-8358-41fa0ee063f8)
 
+### Create deploy VM and apply captured image
 
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/da60dd1c-edb1-447a-b892-2350fa3b8f49)
 
+### Finishedm deployment
 
-
+![image](https://github.com/nicolas-tullio/Tech-Journal/assets/90063315/015de194-667e-4ec8-83d9-098aad851d88)
